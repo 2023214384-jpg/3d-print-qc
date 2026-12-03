@@ -1,6 +1,6 @@
 streamlit
-ultralytics
-plotly
-pandas
+tensorflow-cpu
 pillow
-opencv-python-headless
+numpy
+pandas
+plotly
